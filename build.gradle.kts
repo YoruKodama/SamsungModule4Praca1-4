@@ -18,3 +18,7 @@ dependencies {
 tasks.test {
     useJUnitPlatform()
 }
+tasks.withType<JavaExec> {
+    jvmArgs("-Dfile.encoding=UTF-8")
+    jvmArgs("-Dstdout.encoding=UTF-8")
+}
